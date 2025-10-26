@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Conquer Kinabalu — 4D3N Summit Package</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --sky-700: #0ea5e9;
+      --amber-500: #f59e0b;
+      --muted: #6b7280;
+      --card: #ffffff;
+      --bg: #f8fbff;
+      --radius: 14px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--bg), #ffffff);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    .container{max-width:1100px;margin:0 auto;padding:28px;}
+    /* HERO */
+    .hero{
+      width:100%;
+      min-height:60vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background-image: url("https://images.unsplash.com/photo-1593051313585-fd48aa4f6a41?auto=format&fit=crop&w=2000&q=80");
+      background-size:cover;
+      background-position:center;
+      border-radius:16px;
+      position:relative;
+      overflow:hidden;
+    }
+    .hero::after{
+      /* gentle light gradient rather than heavy dark overlay */
+      content:"";
+      position:absolute; inset:0;
+      background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.35));
+      pointer-events:none;
+    }
+    .hero-content{
+      position:relative; z-index:2;
+      text-align:center; color: #04243f;
+      padding:36px;
+      backdrop-filter: blur(0.5px);
+    }
+    .title{
+      font-size:40px; font-weight:800; margin:0 0 12px;
+      color:#063449;
+      text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+    }
+    .subtitle{font-size:18px; margin:0 0 10px; color:var(--muted);}
+    .price{font-weight:700;color:var(--amber-500);font-size:20px;margin-bottom:14px;}
+
+    .btn{
+      display:inline-block;padding:12px 22px;border-radius:999px;
+      background:var(--amber-500); color:white; text-decoration:none; font-weight:600;
+      box-shadow: 0 6px 20px rgba(245,158,11,0.18);
+    }
+    /* layout cards */
+    .grid{display:grid; gap:18px;}
+    .grid-2{grid-template-columns:repeat(2,1fr);}
+    .grid-3{grid-template-columns:repeat(3,1fr);}
+    .card{
+      background:var(--card); border-radius:var(--radius);
+      padding:18px; box-shadow: 0 6px 18px rgba(8,30,55,0.06);
+      border: 1px solid rgba(14,165,233,0.06);
+    }
+    h2{margin:0 0 12px;color:var(--sky-700);font-size:22px}
+    p.lead{color:var(--muted);margin:0 0 10px}
+
+    ul{margin:0;padding-left:18px;color:#334155}
+    table{width:100%;border-collapse:collapse;background:transparent;}
+    th, td{padding:10px;text-align:left;border-top:1px solid rgba(14,165,233,0.06)}
+    thead th{background:rgba(14,165,233,0.06);font-weight:600}
+
+    /* testimonials */
+    .testimonial{font-style:italic;color:#334155}
+    .meta{font-weight:600;color:var(--sky-700);margin-top:8px}
+
+    /* CTA box */
+    .cta{
+      margin:28px 0;padding:22px;border-radius:14px;
+      background:linear-gradient(90deg,#fff7ed,#eff8ff);
+      display:flex;align-items:center;justify-content:space-between;gap:12px;
+      box-shadow: 0 8px 24px rgba(14,165,233,0.06);
+    }
+    .cta-left{max-width:75%}
+    .cta h3{margin:0 0 6px}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:900px){
+      .grid-2{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .cta{flex-direction:column;align-items:flex-start}
+      .hero{min-height:48vh}
+      .title{font-size:30px}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;background:rgba(14,165,233,0.08);color:var(--sky-700);padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px}
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="pill">Mount Kinabalu • Sabah, Malaysia</div>
+        <h1 id="hero-title" class="title">Conquer Mount Kinabalu — 4D3N Summit Package</h1>
+        <p class="subtitle">An all-inclusive, guided climb to Low's Peak (4,095 m). Perfect for first-timers & experienced trekkers who want a confident, well-supported summit attempt.</p>
+        <div class="price">From RM 2,190 / pax <span class="muted"> (group of 3–4)</span></div>
+        <a class="btn" href="#booking">Book Your Slot</a>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section style="margin-top:28px;">
+      <div class="card">
+        <h2>Why book this package?</h2>
+        <p class="lead">A friendly, well-paced program crafted to maximise comfort and summit success. We handle permits, guides, transport, accommodation and meals so you can focus on the climb and the view.</p>
+
+        <div class="grid grid-3" style="margin-top:14px;">
+          <div class="card" style="text-align:center;">
+            <strong style="display:block;color:var(--sky-700);margin-bottom:8px">All-Inclusive</strong>
+            <div class="muted">Guides, permits, accommodation & meals included</div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <strong style="display:block;color:var(--sky-700);margin-bottom:8px">Scenic Routes</strong>
+            <div class="muted">Tropical rainforest to granite ridge — great photography</div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <strong style="display:block;color:var(--sky-700);margin-bottom:8px">Comfort First</strong>
+            <div class="muted">Rest at Laban Rata hut with warm meals before summit day</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ITINERARY & INCLUSIONS -->
+    <section style="margin-top:22px;">
+      <div class="grid grid-2">
+        <div class="card">
+          <h2>4D3N Itinerary (Snapshot)</h2>
+          <ul style="margin-top:10px">
+            <li><strong>Day 1</strong> — Arrival, registration at Kinabalu Park HQ. Briefing & overnight nearby.</li>
+            <li style="margin-top:8px"><strong>Day 2</strong> — Trek from park HQ to Laban Rata (mountain hut). Rest and acclimatize.</li>
+            <li style="margin-top:8px"><strong>Day 3</strong> — Pre-dawn summit attempt to Low's Peak for sunrise. Descend to park HQ.</li>
+            <li style="margin-top:8px"><strong>Day 4</strong> — Relaxed morning, certificate presentation, depart.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Package Inclusions</h2>
+          <ul style="margin-top:10px">
+            <li>Climbing permits & park fees</li>
+            <li>Certified mountain guide (per group)</li>
+            <li>3 nights accommodation (park area & Laban Rata)</li>
+            <li>Meals as stated (breakfast / lunch / dinner where applicable)</li>
+            <li>Park entrance insurance & ground transport (hotel ⇄ park)</li>
+            <li>Summit achievement certificate</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section style="margin-top:22px;">
+      <div class="card">
+        <h2>Pricing (per person)</h2>
+        <table aria-describedby="pricing-note" style="margin-top:8px">
+          <thead>
+            <tr>
+              <th>Group Size</th>
+              <th>Price (RM)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1 – 2 pax</td><td>RM 2,490</td></tr>
+            <tr><td>3 – 4 pax</td><td>RM 2,190</td></tr>
+            <tr><td>5 pax & above</td><td>RM 2,050</td></tr>
+          </tbody>
+        </table>
+        <div id="pricing-note" class="small" style="margin-top:8px">Prices subject to availability and park quota. Peak season surcharges may apply.</div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section style="margin-top:22px;">
+      <div class="card">
+        <h2>What our climbers say</h2>
+        <p class="testimonial" style="margin-top:10px">"An unforgettable climb — the guide looked after the group so well and we reached the summit at sunrise. Highly recommended!"</p>
+        <div class="meta">— Aina M., Kuala Lumpur</div>
+      </div>
+    </section>
+
+    <!-- CTA BOX -->
+    <section style="margin-top:22px;">
+      <div class="cta">
+        <div class="cta-left">
+          <h3>Ready to join the expedition?</h3>
+          <div class="small">Scan the QR on the poster or click the button to get a free booking quote and available dates.</div>
+          <div class="small" style="margin-top:6px;">For more information, email us at <strong>borneosummit@gmail.com</strong></div>
+        </div>
+        <div>
+          <a id="booking" class="btn" href="mailto:info@borneosummit.example?subject=Kinabalu%20Booking%20Inquiry">Get a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="margin-top:28px;text-align:center;color:var(--muted);font-size:13px">
+      <div>Borneo Summit Adventures © <span id="yr"></span></div>
+      <div style="margin-top:6px">Mount Kinabalu Expedition • Sabah, Malaysia</div>
+    </footer>
+  </main>
+
+  <script>
+    // Set year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
